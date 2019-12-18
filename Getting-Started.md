@@ -121,13 +121,3 @@ Remember to always `End` your subroutines! Now I want to take time to finally st
 `Repeat` works like it does in TI-BASIC. It first executes the code between `Repeat`...`End` and then it tests the condition. If the result is 0, it repeats the procedure. If it is anything else, it stops looping and continues after the `End`.
 
 `getKey` gives you two ways to read keys. Key codes are different in Grammer from TI-BASIC. The first way is to use it like you would in TI-BASIC. For example, `getKey→A` stores the current keypress in A. You can also use something like `getKey(15` to quickly test a specific key. This is great if you want to use multiple key presses. I shamelessly stole this wonderful idea from Axe, I think. Or maybe somebody suggested it to me? I can't remember.
-
-## Math
-See the [Math](math.md) documentation.
-
-### Number System
-
-## Drawing
-See the [Drawing](drawing.md) documentation and the [Drawing Commands](tutorials/drawing.md).
-
-## Data Structures
