@@ -23,8 +23,8 @@ Whereas TI-BASIC is meant for math and analysis and stats, Grammer is meant for 
 If you are going to learn how to effectively use Grammer, you will first need the Grammer interpreter on your calculator (this document assumes you have the latest version of the Grammer App). After that, you should become familiar with Grammer's:
 * [Number system](#number-system)
 * [Math](#math)
-* [Pointers](#pointers)
-* [Drawing](#drawing)
+* [Pointers](https://github.com/Zeda/Grammer2/wiki/Pointers)
+* [Drawing](https://github.com/Zeda/Grammer2/wiki/Drawing)
 * [Data structures](#data-structures) (sprites, arrays)
 
 
