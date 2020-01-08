@@ -1,4 +1,4 @@
-## **Note this page is still in development bug @NonstickAtom785 or @Zeda to get this finished.
+## Note this page is still in development bug @NonstickAtom785 or @Zeda to get this finished.
 # Table of Contents<!-- MDTOC maxdepth:6 firsth1:1 numbering:0 flatten:0 bullets:1 updateOnSave:1 -->
 
 - [Overview](#overview)   
