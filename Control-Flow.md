@@ -54,11 +54,45 @@ A statement is any block of math to be used after the `If`. I used `1` and `0`
 as to represent not just how `If` sees the equation but all control flow
 commands. However, you can use a variable such as `A` or an expression like
 `A>1` which would return `1` if `A` is greater than `1` and `0` if less than
-`A`. I'll explain come cooler features of Grammer's `If` interpretation in the
-next major section.
-
+`A`.
 
 ### While loops
+'While ` is expressed in Grammer just like it is in BASIC. The syntax is `While <<<expression>>>`. This is a type of loop that executes the code inside of its block _while_ the expression is true. If the expression is not true then the whole block is skipped and the program continues executing after the `End`.
+
+Code:
+```
+.0:Return
+While 1
+ClrDraw
+Text(<sub>o<sub>"Hi there!
+DispGraph
+End
+Stop
+```
+This code will continue to clear the graph screen then display the text "Hi there!" forever, unless you break it by pressing [ON].
+
+Instead of using just numbers we can get more control over the flow of the program if we use a pvar and modify it.
+
+Code:
+```
+.0:Return
+42→L
+While L       ;While L is a true statement(not equaling 0) then execute the following code.
+If getKey(15
+0→L
+End
+Stop
+```
+But that's not all! You can also use commands that return an output.
+```
+While pixel-Test(0,0
+GetInc(B
+If B
+##Place holder. Get back to this.
+```
+
+
+
 ### Repeat loops
 ### For loops
 ### Pause If
