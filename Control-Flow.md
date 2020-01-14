@@ -88,9 +88,8 @@ But that's not all! You can also use commands that return an output.
 While pixel-Test(0,0
 GetInc(B
 If B
-##Place holder. Get back to this.
+### Place holder. Get back to this.
 ```
-
 
 
 ### Repeat loops
