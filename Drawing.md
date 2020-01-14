@@ -4,13 +4,10 @@
 
 - [Graphics Buffers](#graphics-buffers)   
 - [Grayscale](#grayscale)   
-- <details>
-  <summary>[Sprites](#sprites)</summary>
-  <br>
+- [Sprites](#sprites)
    - [Sprite Data](#sprite-data)   
    - [Sprite Logic](#sprite-logic)   
    - [Displaying Sprites](#displaying-sprites) 
-  </details>
 
 - [Graphics Commands and Examples](#graphics-tutorial)   
    - [DispGraph](#dispgraph)   
