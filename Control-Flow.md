@@ -13,7 +13,7 @@ using commands such as `If`, `While`, `Repeat`, `For`, and `Goto`/`Lbl`.
 
 ## Using If-Then-Else
 
-If I use `If` in a program `Then`, *if* the statement is true *then* the
+If I use `If` in a program `Then`, *if* the condition is true *then* the
 following code will be executed until the corresponding `End` token is reached.
 
 Code:
@@ -35,9 +35,9 @@ If 1
 <<<code to execute>>>
 ```
 
-If I use an `If`, `Then`, and `Else` in a single block _then_ if the statement
+If I use an `If`, `Then`, and `Else` in a single block _then_ if the condition
 is true, the following code will be executed until the `Else` token. If the
-statement is false the code under `Else` will be executed until the
+condition is false the code under `Else` will be executed until the
 corresponding `End` token is reached.
 
 Code:
@@ -50,14 +50,26 @@ Else
 End
 ```
 
-A statement is any block of math to be used after the `If`. I used `1` and `0`
+A condition is a line of code to be evaluated. I used `1` and `0`
 as to represent not just how `If` sees the equation but all control flow
 commands. However, you can use a variable such as `A` or an expression like
 `A>1` which would return `1` if `A` is greater than `1` and `0` if less than
 `A`.
 
+Unlike TI-BASIC, conditions are evaluated up to a `newline`. This means, for
+example, that you can include `:` and `→` in a condition. For example, you can
+store `3*N` to `K`, and check if it is less than 100:
+```
+If 3*K→N:<100
+Then
+<<do stuff if 3*K is less than 100>>
+Else
+<<do stuff if 3*K is not less than 100>>
+End
+```
+
 ### While loops
-'While ` is expressed in Grammer just like it is in BASIC. The syntax is `While <<<expression>>>`. This is a type of loop that executes the code inside of its block _while_ the expression is true. If the expression is not true then the whole block is skipped and the program continues executing after the `End`.
+'While ` is expressed in Grammer just like it is in BASIC. The syntax is `While <<<condition>>>`. This is a type of loop that executes the code inside of its block _while_ the expression is true. If the expression is not true then the whole block is skipped and the program continues executing after the `End`.
 
 Code:
 ```
@@ -83,6 +95,7 @@ If getKey(15
 End
 Stop
 ```
+
 But that's not all! You can also use commands that return an output.
 ```
 While pixel-Test(0,0
