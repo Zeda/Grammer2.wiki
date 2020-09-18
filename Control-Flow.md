@@ -69,7 +69,7 @@ End
 ```
 
 ### While loops
-'While ` is expressed in Grammer just like it is in BASIC. The syntax is `While <<<condition>>>`. This is a type of loop that executes the code inside of its block _while_ the expression is true. If the expression is not true then the whole block is skipped and the program continues executing after the `End`.
+`While ` is expressed in Grammer just like it is in BASIC. The syntax is `While <<<condition>>>`. This is a type of loop that executes the code inside of its block _while_ the expression is true. If the expression is not true then the whole block is skipped and the program continues executing after the `End`.
 
 Code:
 ```
@@ -83,7 +83,7 @@ Stop
 ```
 This code will continue to clear the graph screen then display the text "Hi there!" forever, unless you break it by pressing [ON].
 
-Instead of using just numbers we can get more control over the flow of the program if we use a pvar and modify it.
+Instead of using just numbers we can get more control over the flow of the program if we use pvar's and modify them.
 
 Code:
 ```
@@ -98,14 +98,22 @@ Stop
 
 But that's not all! You can also use commands that return an output.
 ```
-While pixel-Test(0,0
-GetInc(B
-If B
-### Place holder. Get back to this.
+.0:Return
+Pixel-On(0,0
+While pixel-Test(0,0    ;Check for pixel
+GetInc(B                ;Inc B 
+If B=50                 ;If B=50 change the pixel State
+Pixel-Change(0,0        ;The pixel logic becomes 0 and the loop ends.
+End
+Stop
 ```
 
 
+
 ### Repeat loops
+`Repeat ` is the complete opposite of `While `. Instead of repeating until the statement becomes `false` it repeats until the statement become `true`. This coding block is ideal for checking keys or values to be equal to the desired value or amount.
+
+
 ### For loops
 ### Pause If
 
